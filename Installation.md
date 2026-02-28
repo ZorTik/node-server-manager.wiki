@@ -1,5 +1,3 @@
-## Installation
-
 Follow these steps to install and set up NSM:
 
 1. **Clone the Repository**

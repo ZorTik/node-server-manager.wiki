@@ -1,3 +1,13 @@
+## Prerequisites
+
+Ensure you have the following installed before proceeding with the installation:
+
+- Node.js (v14 or higher)
+- Docker
+- npm (Node Package Manager)
+
+## Installation
+
 Follow these steps to install and set up NSM:
 
 1. **Clone the Repository**

@@ -50,7 +50,7 @@ Follow these steps to install and set up NSM:
    npm run build
    ```
 
-## Running NSM
+## Running
 
 To start the NSM service, use the following command:
 
